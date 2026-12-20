@@ -1,0 +1,12 @@
+{
+  "name": "booking-lapangan-preview",
+  "private": true,
+  "scripts": {
+    "serve": "python tests/serve_preview.py",
+    "test": "playwright test",
+    "test:python": "pytest -q tests/ui_preview_test.py"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

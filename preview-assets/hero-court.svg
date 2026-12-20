@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Lapangan futsal Arena 27</title>
+  <desc id="desc">Illustrasi lapangan futsal indoor dengan garis putih dan lampu olahraga.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#10263A"/>
+      <stop offset="1" stop-color="#071521"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C6B5A"/>
+      <stop offset="1" stop-color="#0C3D37"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#8BD7C3" stroke-opacity=".1"/>
+    </pattern>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="620" fill="url(#sky)"/>
+  <path d="M0 178L600 42L1200 178V330L600 210L0 330Z" fill="#172E42"/>
+  <path d="M0 330L600 210L1200 330V420L600 298L0 420Z" fill="url(#floor)"/>
+  <path d="M0 420L600 298L1200 420V620H0Z" fill="#092A2A"/>
+  <path d="M0 420L600 298L1200 420V620H0Z" fill="url(#grid)"/>
+  <path d="M210 486L600 392L990 486" fill="none" stroke="#E7FFF8" stroke-width="7" stroke-opacity=".85"/>
+  <path d="M600 392V620" fill="none" stroke="#E7FFF8" stroke-width="7" stroke-opacity=".85"/>
+  <path d="M382 445L600 392L818 445V574L600 520L382 574Z" fill="none" stroke="#E7FFF8" stroke-width="5" stroke-opacity=".75"/>
+  <path d="M600 392L600 620" stroke="#E7FFF8" stroke-width="2" stroke-opacity=".35"/>
+  <g fill="#F8D76C" filter="url(#glow)">
+    <path d="M118 142L174 116L198 146L142 172Z"/>
+    <path d="M344 94L400 68L424 98L368 124Z"/>
+    <path d="M776 68L832 94L808 124L752 98Z"/>
+    <path d="M1002 116L1058 142L1034 172L978 146Z"/>
+  </g>
+  <g fill="#B9F5E5">
+    <circle cx="120" cy="142" r="3"/><circle cx="344" cy="94" r="3"/>
+    <circle cx="776" cy="68" r="3"/><circle cx="1002" cy="116" r="3"/>
+  </g>
+  <g transform="translate(96 476)">
+    <rect width="224" height="92" rx="4" fill="#08151F" fill-opacity=".88" stroke="#77D8C3" stroke-opacity=".55"/>
+    <circle cx="28" cy="28" r="8" fill="#F8D76C"/>
+    <text x="48" y="34" fill="#F8FFF9" font-family="Arial, sans-serif" font-size="20" font-weight="700">Arena 27</text>
+    <text x="20" y="65" fill="#B9CDD4" font-family="Arial, sans-serif" font-size="14">Lapangan futsal · Jakarta</text>
+  </g>
+</svg>

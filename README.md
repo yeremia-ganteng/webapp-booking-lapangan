@@ -1,78 +1,41 @@
-# Arena 27 — WebApp Booking Lapangan
+# WebApp Booking Lapangan
 
-Preview web app untuk booking lapangan olahraga (futsal, badminton, dan basket): cek jadwal yang kosong, pilih jam, isi data pemesan, lalu "bayar" lewat QRIS. Bukti booking bisa dibuka lewat tautan pribadi.
+Repo ini disiapkan untuk pengembangan proyek **WebApp Booking Lapangan**. Isi proyek masih kosong dan akan ditambahkan secara bertahap oleh tim.
 
-> **Status:** preview / prototipe front-end. Data jadwal dan pembayaran masih disimulasikan di browser — belum ada backend maupun payment gateway sungguhan.
+- Repo: <https://github.com/yeremia-ganteng/webapp-booking-lapangan>
+- Branch utama: `main`
 
-## Fitur
+## Aturan Dasar Kolaborasi
 
-- Jadwal per lapangan (Futsal, Badminton, Basket) dengan pilihan tanggal.
-- Pilih satu atau beberapa slot jam; harga menyesuaikan jam reguler/malam.
-- Form pemesan dengan validasi nama dan nomor WhatsApp.
-- Simulasi pembayaran QRIS dengan hitung mundur dan bukti booking.
-- Tampilan responsif untuk desktop dan mobile.
+- `main` selalu stabil; jangan push langsung ke `main`.
+- Satu tugas = satu branch = satu Pull Request.
+- Mulai branch baru dari `main` terbaru:
 
-## Teknologi
-
-- HTML, CSS, dan JavaScript vanilla — tanpa framework atau build step.
-- Node.js (>= 20) + [Playwright](https://playwright.dev/) untuk test UI.
-- Python 3.9+ untuk server preview lokal (`tests/serve_preview.py`).
-
-## Struktur Proyek
-
-```text
-.
-├── app.js                       # Logika jadwal, booking, pembayaran, bukti booking
-├── styles.css                   # Seluruh styling (desktop & mobile)
-├── preview/
-│   └── index.html               # Halaman utama preview
-├── preview-assets/              # Ilustrasi SVG lapangan
-├── tests/
-│   ├── serve_preview.py         # Server statis lokal di port 4173
-│   ├── ui-preview.spec.js       # Test Playwright (JavaScript)
-│   └── ui_preview_test.py       # Test Playwright (Python/pytest)
-├── playwright.config.js
-└── package.json
+```bash
+git switch main
+git pull
+git switch -c feat/nama-fitur
 ```
 
-## Menjalankan di Lokal
+- Setelah selesai, commit lalu push branch tersebut:
 
-Prasyarat: Git, Node.js 20+, dan Python 3.9+.
+```bash
+git add <file-yang-diubah>
+git commit -m "feat: deskripsi singkat perubahan"
+git push -u origin feat/nama-fitur
+```
+
+- Format pesan commit: `feat: ...`, `fix: ...`, `docs: ...`, `style: ...`, `refactor: ...`, `test: ...`, `chore: ...`.
+- Buka Pull Request di GitHub, minta minimal satu anggota tim review, lalu merge dan hapus branch-nya.
+- Jangan commit dependency, hasil build/test, atau file rahasia (`.env`); aturannya ada di `.gitignore`.
+
+## Mengundang Anggota Tim
+
+Owner dapat mengundang anggota lewat **Settings → Collaborators → Add people** dengan role **Write**:
+<https://github.com/yeremia-ganteng/webapp-booking-lapangan/settings/access>
+
+Setelah diundang, anggota tim bisa clone repo:
 
 ```bash
 git clone https://github.com/yeremia-ganteng/webapp-booking-lapangan.git
-cd webapp-booking-lapangan
-npm install
-npm run serve
 ```
-
-Buka <http://127.0.0.1:4173/preview/> di browser. Hentikan server dengan `Ctrl+C`.
-
-Jika perintah `python` tidak tersedia (umum di Linux/macOS), jalankan langsung:
-
-```bash
-python3 tests/serve_preview.py
-```
-
-## Menjalankan Test
-
-```bash
-npx playwright install chromium   # sekali saja, unduh browser untuk Playwright
-npm test                          # test UI Playwright
-```
-
-Opsional, test versi Python:
-
-```bash
-pip install pytest pytest-playwright
-playwright install chromium
-npm run test:python
-```
-
-Jika ingin memakai Chromium yang sudah terpasang tanpa mengunduh ulang, set environment variable `PLAYWRIGHT_CHROMIUM_PATH` ke path executable Chrome/Chromium sebelum menjalankan `npm test`.
-
-## Kolaborasi Tim
-
-Repo ini **publik**: siapa pun bisa melihat dan meng-clone. Untuk bisa push langsung ke repo, owner perlu mengundang anggota sebagai collaborator (Settings → Collaborators → **Add people**).
-
-Alur kerja branch, commit, Pull Request, review, dan penyelesaian konflik dijelaskan di [CONTRIBUTING.md](CONTRIBUTING.md).
